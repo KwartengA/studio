@@ -1,0 +1,35 @@
+---
+import Shell from "../layouts/Shell.astro";
+---
+
+<Shell title="Kwarteng" description="My portfolio">
+  <main
+    class="container mx-auto px-5 mt-16 max-w-2xl"
+    transition:animate="fade"
+  >
+    <h1 class="mt-4 text-3xl font-bold text-neutral-100">Hey, I'm Kwarteng.</h1>
+
+    <div class="mt-6 space-y-4 text-lg leading-relaxed text-neutral-300">
+      <p>
+        I craft mobile experiences, the kind you reach for without thinking. I
+        care a lot about the <span class="text-neutral-100 font-medium"
+          >why</span
+        > behind everything: why systems work the way they do, why decisions are made
+        the way they are.
+      </p>
+
+      <p>
+        Here, you'll find <a
+          href="/projects"
+          class="fancy-link text-green-500 font-bold"
+          style="font-family: 'Nunito', sans-serif;">stuff I'm building</a
+        > and occasionally some <a
+          href="/blog"
+          class="color-sweep font-bold"
+          style="font-family: 'Nunito', sans-serif;"
+>thoughts I couldn't keep to myself</a
+        >. Still figuring out the rest.
+      </p>
+    </div>
+  </main>
+</Shell>

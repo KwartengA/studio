@@ -1,0 +1,16 @@
+---
+import Shell from '../layouts/Shell.astro'
+import { Layers } from 'lucide-astro'
+---
+
+<Shell title="Projects" description="My projects">
+  <main class="container mx-auto px-5" transition:animate="initial">
+    <div class="flex flex-col items-center gap-4 text-center mt-40">
+      <h1 class="text-4xl font-bold text-neutral-100">Projects</h1>
+      <Layers size={52} class="text-neutral-700" />
+      <p class="max-w-sm text-neutral-500 text-sm">
+        Nothing here yet. Projects will show up here as I build and ship them.
+      </p>
+    </div>
+  </main>
+</Shell>

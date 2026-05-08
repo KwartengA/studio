@@ -1,0 +1,31 @@
+---
+import { Twitter } from "lucide-astro";
+const today = new Date();
+---
+
+<footer
+  class="container mx-auto mb-[2rem] mt-[8rem] border-t border-t-zinc-200 px-5 pt-5"
+>
+  <div class="flex items-center justify-between">
+    <div class="text-sm font-serif font-semibold text-blue-400">
+      &copy; {today.getFullYear()} Kwarteng Andrews. All rights reserved.
+    </div>
+
+    <a
+      href="https://x.com/kwarteng02"
+      target="_blank"
+      rel="noopener noreferrer"
+      class="flex w-48 flex-col rounded-xl border border-neutral-700 bg-neutral-800 transition-all duration-200 hover:-rotate-2 hover:border-neutral-600 hover:bg-neutral-700 active:scale-95"
+    >
+      <div class="flex flex-col gap-10 p-4">
+        <Twitter size={22} class="text-neutral-300" />
+        <div>
+          <div class="text-sm text-neutral-400">Twitter</div>
+        </div>
+      </div>
+      <div class="border-t border-dashed border-neutral-600 px-4 py-3">
+        <span class="font-mono font-semibold text-neutral-100">Reach out</span>
+      </div>
+    </a>
+  </div>
+</footer>

@@ -1,0 +1,16 @@
+---
+import Shell from '../layouts/Shell.astro'
+import { NotebookPen } from 'lucide-astro'
+---
+
+<Shell title="Blog" description="My blog">
+  <main class="container mx-auto px-5" transition:animate="slide">
+    <div class="flex flex-col items-center gap-4 text-center mt-40">
+      <h1 class="text-4xl font-bold text-neutral-100">Blog</h1>
+      <NotebookPen size={52} class="text-neutral-700" />
+      <p class="max-w-sm text-neutral-500 text-sm">
+        No posts yet. Check back soon — I will be writing here regularly.
+      </p>
+    </div>
+  </main>
+</Shell>

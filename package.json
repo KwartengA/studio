@@ -1,0 +1,23 @@
+{
+  "name": "webl",
+  "type": "module",
+  "version": "0.0.1",
+  "engines": {
+    "node": ">=22.12.0"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "astro": "astro"
+  },
+  "dependencies": {
+    "@fontsource/geist-sans": "^5.2.5",
+    "@fontsource/karla": "^5.2.8",
+    "@fontsource/nunito": "^5.2.7",
+    "@tailwindcss/vite": "^4.2.4",
+    "astro": "^6.2.1",
+    "lucide-astro": "^0.556.0",
+    "tailwindcss": "^4.2.4"
+  }
+}

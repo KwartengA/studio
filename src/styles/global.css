@@ -1,0 +1,45 @@
+@import "tailwindcss";
+@import "@fontsource/geist-sans";
+@import "@fontsource/nunito/600.css";
+
+body {
+  background-color: #171717;
+  font-family: "Geist Sans", sans-serif;
+}
+
+.fancy-link {
+  position: relative;
+  text-decoration: none;
+  display: inline-block;
+}
+
+.fancy-link::after {
+  content: '';
+  position: absolute;
+  bottom: -2px;
+  left: 0;
+  width: 0;
+  height: 2px;
+  background-color: currentColor;
+  transition: width 0.3s ease;
+}
+
+.fancy-link:hover::after {
+  width: 100%;
+}
+
+.color-sweep {
+  display: inline-block;
+  text-decoration: none;
+  background-image: linear-gradient(to right, #3b82f6 50%, #EC7C4C 50%);
+  background-size: 200% 100%;
+  background-position: right bottom;
+  -webkit-background-clip: text;
+  background-clip: text;
+  -webkit-text-fill-color: transparent;
+  transition: background-position 0.4s ease;
+}
+
+.color-sweep:hover {
+  background-position: left bottom;
+}
