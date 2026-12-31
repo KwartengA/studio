@@ -1,0 +1,13 @@
+---
+import { formatDate } from '../lib/format-date'
+
+interface Props {
+  date: Date
+}
+
+const { date } = Astro.props
+---
+
+<time datetime={date.toISOString().slice(0, 10)} class="text-sm text-neutral-400">
+  {formatDate(date)}
+</time>

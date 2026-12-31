@@ -1,0 +1,36 @@
+---
+import { render } from 'astro:content'
+import PostDate from '../../components/PostDate.astro'
+import Shell from '../../layouts/Shell.astro'
+import { getPosts, type Post } from '../../lib/posts'
+
+export async function getStaticPaths() {
+  const posts = await getPosts()
+  return posts.map((post) => ({
+    params: { slug: post.entry.id },
+    props: { post },
+  }))
+}
+
+interface Props {
+  post: Post
+}
+
+const { entry, date } = Astro.props.post
+const { title, description } = entry.data
+const { Content } = await render(entry)
+---
+
+<Shell title={title} description={description}>
+  <main class="container mx-auto mt-16 max-w-2xl px-5" transition:animate="slide">
+    <article>
+      <PostDate date={date} />
+      <h1 class="mt-2 text-3xl font-bold text-neutral-100">{title}</h1>
+      <p class="mt-2 text-lg text-neutral-400">{description}</p>
+
+      <div class="prose prose-neutral prose-invert mt-10 max-w-none">
+        <Content />
+      </div>
+    </article>
+  </main>
+</Shell>
