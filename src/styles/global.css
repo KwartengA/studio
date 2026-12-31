@@ -2,6 +2,8 @@
 @import "@fontsource/geist-sans";
 @import "@fontsource/nunito/600.css";
 
+@plugin "@tailwindcss/typography";
+
 body {
   background-color: #171717;
   font-family: "Geist Sans", sans-serif;

@@ -1,0 +1,31 @@
+name: Stamp post dates
+
+on:
+  push:
+    branches: [master]
+    paths: ['src/content/blog/*.md']
+
+permissions:
+  contents: write
+
+concurrency:
+  group: stamp-post-dates
+
+jobs:
+  stamp:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          ref: ${{ github.ref_name }}
+          fetch-depth: 0
+
+      - run: node src/lib/stamp-post-dates.mjs
+
+      - name: Commit stamped dates
+        run: |
+          git diff --quiet && exit 0
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git commit -am "Stamp post dates"
+          git push
